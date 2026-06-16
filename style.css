@@ -1,0 +1,48 @@
+.button {
+  background-color: #04d2f7;
+  color: #00c3ff;
+  border: none;
+  padding: 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.current-price {
+  color: #00b7ff;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.previous-price {
+  color: #000000;
+  text-decoration: line-through;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  font: end;
+}
+
+.p {
+  font-size: 16px;
+  color: #333333;
+  font-weight: normal;
+  font-family: Arial, sans-serif;
+}
+
+img.add-to-cart {
+  width: 100%;
+  height: auto;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.img.product-image {
+  width: 100%;
+  height: auto;
+  font-size: 16px;
+  font-weight: normal;
+}

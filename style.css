@@ -1,48 +1,130 @@
-.button {
-  background-color: #04d2f7;
-  color: #00c3ff;
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f2f2f2;
+  color: #222;
+  text-align: center;
+}
+
+header {
+  background: #222;
+  color: white;
+  padding: 45px 20px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+main {
+  padding: 35px;
+}
+
+.card {
+  background: white;
+  max-width: 500px;
+  margin: 0 auto 40px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition:
+    transform 0.4s,
+    background-color 0.4s;
+}
+
+.card:hover {
+  transform: scale(1.05) rotate(1deg);
+  background-color: #e8f0ff;
+}
+
+.card img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 10px;
+  transition: transform 0.4s;
+}
+
+.card img:hover {
+  transform: scale(1.1) rotate(3deg);
+}
+
+a {
+  color: #007bff;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #0056b3;
+  transition: color 0.3s;
+}
+
+button {
+  padding: 10px 20px;
   border: none;
-  padding: 20px;
+  border-radius: 7px;
+  background-color: #007bff;
+  color: white;
   font-size: 16px;
   cursor: pointer;
+  transition:
+    background-color 0.3s,
+    transform 0.3s;
 }
 
-.current-price {
-  color: #00b7ff;
-  font-size: 24px;
-  font-weight: bold;
+button:hover {
+  background-color: #0056b3;
+  transform: scale(1.5);
 }
 
-.previous-price {
-  color: #000000;
-  text-decoration: line-through;
-  font-size: 16px;
-  font-weight: normal;
+.ball-section {
+  margin-top: 45px;
 }
 
-.image {
-  width: 100%;
-  height: auto;
-  font: end;
+.ball {
+  width: 55px;
+  height: 55px;
+  background-color: #007bff;
+  border-radius: 50%;
+  margin: 25px auto;
+  animation: bounce 2s infinite;
 }
 
-.p {
-  font-size: 16px;
-  color: #333333;
-  font-weight: normal;
-  font-family: Arial, sans-serif;
+footer {
+  background: #222;
+  color: white;
+  padding: 20px;
+  position: relative;
 }
 
-img.add-to-cart {
-  width: 100%;
-  height: auto;
-  font-size: 16px;
-  font-weight: normal;
+@keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-80px);
+  }
+  100% {
+    transform: translateY(0);
+  }
 }
 
-.img.product-image {
-  width: 100%;
-  height: auto;
-  font-size: 16px;
-  font-weight: normal;
+/* fade in + animation */
+@keyframes fademove {
+  0% {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  50% {
+    opacity: 0.5;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
